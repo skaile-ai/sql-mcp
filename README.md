@@ -33,3 +33,7 @@ for how the bundled server is delivered.
 Supplied via the existing Skaile workspace secret-injection mechanism (`env:` references resolved by
 `SecretProviderChain`, or `auth: backend` via the platform credential mediator). No credentials are
 baked into the catalog entry.
+
+## License
+
+[Apache-2.0](LICENSE)
